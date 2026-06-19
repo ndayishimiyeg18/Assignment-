@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- CSS Styling for navigation buttons -->
+    <style>
+    nav a {
+        text-decoration: none;
+        color: white;
+        background-color: green;
+        padding: 10px 20px;
+        font-size: 18px;
+        border-radius: 5px;
+        margin-right: 10px;
+        display: inline-block;
+    }
+
+    /* Hover effect */
+    nav a:hover {
+        color: white;
+        background-color: blue;
+    }
+</style>
+     
+  <title>Differences between Communication Protocols and their importance</title>
+</head>
+<body>
+<nav>
+<a href="index.html">Home</a>            
+<a href="communication.html">Communication</a>
+    </nav>
+  <h1>Differences between Communication Protocols and their importance</h1>
+
+  <h2>HTTP vs. HTTPS</h2>
+  
+  <p>
+    HTTP is the standard protocol for transferring data on the web. 
+    HTTPS adds encryption through SSL/TLS, ensuring secure communication 
+    between client and server. HTTPS is vital for protecting sensitive information.
+  </p>
+    <!-- HTTP vs HTTPS difference table -->     
+  <table border="1" cellpadding="8">
+    <tr>
+      <th>Feature</th>
+      <th>HTTP</th>
+      <th>HTTPS</th>
+    </tr>
+    <tr>
+      <td>Security</td>
+      <td>No encryption and attackers may attempt to breach the website. </td>
+      <td>Encrypted with SSL/TLS</td>
+    </tr>
+    <tr>
+      <td>Port</td>
+      <td>80</td>
+      <td>443</td>
+      
+    </tr>
+    <tr>
+    <td>authentication</td>
+    <td> Does not verify the website's identity</td>
+    <td>Verifies the website using a digital(SSL/TLS)Certificate</td>
+    </tr>
+    <tr>
+     <td>Data integrity</td>
+     <td>Data can be modified during transmission</td>
+     <td>Protects data from being altered during transmission</td>
+    </tr>
+    <tr>
+     <td>Suitability</td>
+     <td>Websites that do not transmit sensitive information</td>
+     <td>Used Online banking, e-commerce, loginpages, and any website handling sensitive information</td>
+    </tr>
+    <tr>
+     <tr>
+      <td>Use Case</td>
+      <td>Basic websites</td>
+      <td>Secure websites(eg:Bank)</td>
+      
+    </tr>
+  </table>
+     
+  <h2>FTP vs. SFTP</h2>
+  <p>
+    FTP is used to transfer files between computers but does not encrypt data.  
+    SFTP, built on SSH, provides secure file transfer with encryption, ensuring confidentiality.
+     <!-- FTP vs SFTP table -->
+    <table border="1" cellpadding="8">
+
+    <tr>
+      <th>FTP(File Transfer Protocol)</th>
+      <th>SFTP(Secure File Transfer Protocol)</th>
+    </tr>
+    <tr>
+     <td>Used for transferring files in trusted internal networks.</td>
+     <td>Used for transferring files over untrusted networks like the internet.</td>
+    </tr>
+    <tr>
+    <td>Used to upload and download website files to servers.</td>
+    <td>Used to securely upload and download website files on production servers.</td>
+    </tr>
+    <tr>
+      <td>It is used for non-sensitive data transfer (Eg: public files, documents).</td>
+      <td>Used for sensitive or confidential data transfer (E.g. passwords, business data).</td>
+      
+    </tr>
+  </p>
+</table>
+  <!-- Image section -->
+  <img src="images\profile.jpg.png" alt="Profile Image" width="300">
+  
+  <h2>Summary</h2>
+  <p>
+    Secure communication protocols are essential because they protect data during transmission. 
+    They use encryption to keep information confidential, authentication to verify the identities of users and devices,
+    Sand integrity checks to ensure data is not altered. 
+    They also help prevent cyberattacks, protect user privacy, support secure online transactions, enable safe remote access, and ensure organizations comply with security standards and regulations. Overall, secure communication protocols help maintain the confidentiality, integrity, and authenticity of information shared over networks.
+  </p>
+  
+  <p>
+    <a href="index.html">Click here to return to the home page</a>
+  </p>
+
+</body>
+</html>
